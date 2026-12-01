@@ -1,0 +1,138 @@
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@300) STR_VAR bam_file=q6zsc2d RET d1=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@301) STR_VAR bam_file=q6zsb1d RET d2=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@302) STR_VAR bam_file=q6zsc2d RET d3=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@303) STR_VAR bam_file=q6zse6d RET d4=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@304) STR_VAR bam_file=q6zss2ad RET d5=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@305) STR_VAR bam_file=q6zss2ae RET d6=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@306) STR_VAR bam_file=q6zss2bd RET d7=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@307) STR_VAR bam_file=q6zss2be RET d8=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@308) STR_VAR bam_file=q6zss2cd RET d9=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@309) STR_VAR bam_file=q6zss2ce RET d10=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@310) STR_VAR bam_file=q6zss3ad RET d11=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@311) STR_VAR bam_file=q6zss3bd RET d12=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@312) STR_VAR bam_file=q6zss3cd RET d13=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@313) STR_VAR bam_file=q6zsc3d RET d14=icon END
+LAF cd_new_portrait_icon INT_VAR string= RESOLVE_STR_REF (@314) STR_VAR bam_file=q6zsc4d RET d15=icon END
+
+
+
+
+COPY_EXISTING ~q6zsa2c.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d1 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zsb1c.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d2 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zsc2c.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d3 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zss2b3.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d4 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zse6a.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d4 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zss2a1.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d5 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zss2a2.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d6 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zss2b1.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d7 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zss2b2.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d8 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zss2c.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d9 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zss2c1.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d10 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zsc2d.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d14 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zsc3b.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d15 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zsc4b.spl~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d15 END
+BUT_ONLY
+
+
+
+COPY_EXISTING ~q6zsia1.itm~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d11 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zsia2.itm~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d11 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zsia3.itm~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d11 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zsia4.itm~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d11 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zsia5.itm~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d11 END
+BUT_ONLY
+
+
+COPY_EXISTING ~q6zsib1.itm~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d12 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zsib2.itm~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d12 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zsib3.itm~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d12 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zsib4.itm~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d12 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zsib5.itm~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d12 END
+BUT_ONLY
+
+
+COPY_EXISTING ~q6zsic1.itm~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d13 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zsic2.itm~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d13 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zsic3.itm~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d13 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zsic4.itm~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d13 END
+BUT_ONLY
+
+COPY_EXISTING ~q6zsic5.itm~ override
+LPF ALTER_EFFECT INT_VAR match_opcode=142 parameter2=d13 END
+BUT_ONLY
