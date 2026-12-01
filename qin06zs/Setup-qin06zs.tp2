@@ -7,12 +7,12 @@ VERSION ~v1.13~
 
 AUTO_EVAL_STRINGS
 
-AUTO_TRA ~%MOD_FOLDER%/tra/%s~
+AUTO_TRA ~%MOD_FOLDER%/tra/EE/%s~
 
 
 LANGUAGE  ~Simplified Chinese~	~schinese~  
-								~qin06zs/tra/schinese/prompts.tra~
-								~qin06zs/tra/schinese/setup.tra~
+								~qin06zs/tra/prompts/prompts-%WEIDU_OS%.tra~                     
+								~qin06zs/tra/setup.tra~
 								~qin06zs/tra/schinese/qin06zs.tra~   
 
 
