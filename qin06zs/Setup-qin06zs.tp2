@@ -7,7 +7,7 @@ VERSION ~v1.13~
 
 AUTO_EVAL_STRINGS
 
-AUTO_TRA ~%MOD_FOLDER%/tra/EE/%s~
+AUTO_TRA ~%MOD_FOLDER%/tra/%s~
 
 
 LANGUAGE  ~Simplified Chinese~	~schinese~  
