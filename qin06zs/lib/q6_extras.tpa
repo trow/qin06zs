@@ -1,0 +1,73 @@
+// ============================================================================
+// 烤鱼版附加修改（2026-12-26）：原文件保持不动，本文件只追加
+// ----------------------------------------------------------------------------
+//   - 子法术描述补全（对应 gsConfigIA u005）：33 个子法术，TRA @2000..@2032
+// ============================================================================
+
+// ---- 子法术描述 ----
+COPY_EXISTING ~q6zsk1a.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2000
+COPY_EXISTING ~q6zsk1b.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2001
+COPY_EXISTING ~q6zsk1c.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2002
+COPY_EXISTING ~q6zsk2a.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2003
+COPY_EXISTING ~q6zsk2b.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2004
+COPY_EXISTING ~q6zsk2c.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2005
+COPY_EXISTING ~q6zsk3a.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2006
+COPY_EXISTING ~q6zsk3b.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2007
+COPY_EXISTING ~q6zsk3c.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2008
+COPY_EXISTING ~q6zss2a.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2009
+COPY_EXISTING ~q6zss2b.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2010
+COPY_EXISTING ~q6zss2c.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2011
+COPY_EXISTING ~q6zss3a.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2012
+COPY_EXISTING ~q6zss3b.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2013
+COPY_EXISTING ~q6zss3c.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2014
+COPY_EXISTING ~q6zss4a.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2015
+COPY_EXISTING ~q6zss4b.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2016
+COPY_EXISTING ~q6zss4c.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2017
+COPY_EXISTING ~q6zss5a.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2018
+COPY_EXISTING ~q6zss5b.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2019
+COPY_EXISTING ~q6zss5c.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2020
+COPY_EXISTING ~q6zss6a.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2021
+COPY_EXISTING ~q6zss6b.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2022
+COPY_EXISTING ~q6zss6c.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2023
+COPY_EXISTING ~q6zss7a.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2024
+COPY_EXISTING ~q6zss7b.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2025
+COPY_EXISTING ~q6zss7c.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2026
+COPY_EXISTING ~q6zss8a.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2027
+COPY_EXISTING ~q6zss8b.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2028
+COPY_EXISTING ~q6zss8c.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2029
+COPY_EXISTING ~q6zss9a.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2030
+COPY_EXISTING ~q6zss9b.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2031
+COPY_EXISTING ~q6zss9c.spl~ ~override~
+	SAY UNIDENTIFIED_DESC @2032
